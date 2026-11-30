@@ -6,7 +6,7 @@
 <title>Shakti | Portfolio</title>
 <!-- Favicon Icon -->
     <link rel="icon" type="image/png"
-          href="/PortfolioProfile/image/favicon.png">
+          href th:src="@{/PortfolioProfile/image/favicon.png}">
 
 
 <link rel="stylesheet" th:href="@{/css/style.css}">
@@ -81,8 +81,7 @@
 
 			<div class="about-grid reveal">
 				<div class="about-photo">
-					<img th:src="@{/image/shakti.jpg}" alt="Shakti">
-						alt="Shakti profile photo">
+					<img th:src="@{/image/shakti.jpg}" alt="Shakti profile photo">
 				</div>
 
 				<div class="about-content">
@@ -119,7 +118,7 @@
 					</div>
 
 					<div class="about-buttons">
-						<a href="/PortfolioProfile/cv" class="btn btn-primary"> <i
+						<a href th:src="@{/PortfolioProfile/cv}" class="btn btn-primary"> <i
 							class="fas fa-download"></i> Download CV
 						</a> <a href="#contact" class="btn btn-outline">Hire Me</a>
 					</div>
