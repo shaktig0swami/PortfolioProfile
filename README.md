@@ -13,57 +13,33 @@ This portfolio showcases my technical skills, projects, services, and profession
 ✨ Features
 
 Modern and responsive portfolio design
-
 Professional introduction and About Me section
-
 Technical skills and technologies showcase
-
 Projects with descriptions and technology details
-
 Services section
-
 Downloadable Resume / CV
-
 Contact form for direct communication
-
 Smooth scrolling and interactive animations
-
 Responsive navigation menu
 
 🛠️ Technologies Used
 
 Backend
-
 Java
-
 Spring Boot
-
 Spring MVC
-
 Thymeleaf
-
 Frontend
-
 HTML5
-
 CSS3
-
 JavaScript
-
 Font Awesome
-
 Google Fonts
-
 Database & Tools
-
 MySQL
-
 Maven
-
 Eclipse IDE
-
 Git & GitHub
-
 Render (Deployment)
 
 📂 Projects Featured
@@ -81,11 +57,8 @@ An application for managing employee records using Java, Spring MVC, JSP, and My
 A banking application built using Spring Boot, MySQL, and Thymeleaf, featuring:
 
 User Registration & Login
-
 Balance Inquiry
-
 Deposit & Withdrawal
-
 Money Transfer
 
 👨‍💻 About Me
@@ -97,41 +70,29 @@ I enjoy learning new technologies, solving programming problems, and developing 
 Currently, I am focusing on improving my knowledge of:
 
 Spring Boot & Spring Security
-
 RESTful APIs
-
 Microservices Architecture
-
 Database Management
-
 AWS & Cloud Technologies
 
 📬 Connect With Me
 
 GitHub: @shaktig0swami
-
 LinkedIn: @shaktigiri00
 
 ⚙️ Run Locally
 
 Clone the repository:
-
 git clone YOUR_GITHUB_REPOSITORY_URL
-
 Open the project in Eclipse or IntelliJ IDEA.
 
 Configure your MySQL database in application.properties.
 
 Build the project using Maven:
-
 mvn clean install
-
 Run the Spring Boot application:
-
 mvn spring-boot:run
-
 Open your browser:
-
 http://localhost:8080/PortfolioProfile/
 
 Support
