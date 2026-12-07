@@ -665,7 +665,7 @@ footer {
     }
 
     .about-photo img {
-        height: 435px;
+        height: auto;
     }
 
     .stats {
@@ -774,7 +774,7 @@ footer {
     }
 
     .about-photo img {
-        height: 435px;
+        height: auto;
     }
 }
 
